@@ -1,0 +1,39 @@
+{
+  "source": "Retraction Watch Database",
+  "retrieved_on": "2025-04-18",
+  "retrieval_date_basis": "Reported by the study author",
+  "source_documentation": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+  "original_download_endpoint": null,
+  "study_window": {
+    "publication_year_min": 2000,
+    "publication_year_max": 2024,
+    "retraction_year_min": 2000,
+    "retraction_year_max": 2024
+  },
+  "files": [
+    {
+      "path": "raw/retraction_watch.csv.gz",
+      "rows": 63275,
+      "columns": 20,
+      "role": "Retained source export for sample and field validation",
+      "latest_recorded_retraction_date": "2025-04-10"
+    },
+    {
+      "path": "processed/study_window.csv.gz",
+      "rows": 56752,
+      "columns": 24,
+      "role": "Preprocessed study-window input including inherited team, institution, and country counts"
+    }
+  ],
+  "analytic_sample_rows": 56751,
+  "excluded_affiliation_record_ids": [
+    34181
+  ],
+  "storage": "Lossless gzip compression of the retained input CSV bytes",
+  "upstream_preprocessing": "Team and institution counts are inherited from the retained processed file. Country labels are harmonised and distinct country counts are recomputed during analysis.",
+  "country_harmonisation": {
+    "Taiwan": "China",
+    "deduplication": "Each publication contributes once per harmonised country",
+    "affected_country_counts": 101
+  }
+}
