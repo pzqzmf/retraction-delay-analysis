@@ -1,0 +1,16 @@
+Variable pair,N,Spearman ρ,95% CI,p,q (BH)
+ln(delay + 1) – TeamSize,"56,751",0.205,"[0.197, 0.213]",< 0.001,< 0.001
+ln(delay + 1) – InstitutionCounts,"56,751",0.180,"[0.172, 0.187]",< 0.001,< 0.001
+ln(delay + 1) – CountryCounts,"56,751",0.094,"[0.086, 0.101]",< 0.001,< 0.001
+ln(delay + 1) – SubjectCounts,"56,751",-0.072,"[-0.081, -0.064]",< 0.001,< 0.001
+ln(delay + 1) – ReasonCounts,"56,751",0.240,"[0.233, 0.248]",< 0.001,< 0.001
+TeamSize – InstitutionCounts,"56,751",0.572,"[0.565, 0.577]",< 0.001,< 0.001
+TeamSize – CountryCounts,"56,751",0.276,"[0.269, 0.284]",< 0.001,< 0.001
+TeamSize – SubjectCounts,"56,751",-0.083,"[-0.090, -0.075]",< 0.001,< 0.001
+TeamSize – ReasonCounts,"56,751",0.063,"[0.054, 0.071]",< 0.001,< 0.001
+InstitutionCounts – CountryCounts,"56,751",0.459,"[0.453, 0.466]",< 0.001,< 0.001
+InstitutionCounts – SubjectCounts,"56,751",-0.015,"[-0.024, -0.008]",0.00023,0.000247
+InstitutionCounts – ReasonCounts,"56,751",0.131,"[0.123, 0.140]",< 0.001,< 0.001
+CountryCounts – SubjectCounts,"56,751",0.000,"[-0.008, 0.008]",0.978,0.978
+CountryCounts – ReasonCounts,"56,751",0.060,"[0.052, 0.068]",< 0.001,< 0.001
+SubjectCounts – ReasonCounts,"56,751",0.117,"[0.108, 0.125]",< 0.001,< 0.001

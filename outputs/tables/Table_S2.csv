@@ -1,0 +1,9 @@
+Validation item,Result
+Records with unparseable or missing dates,0 (0.00%)
+Computed delay identical to recorded delay field,"56,751 / 56,751 (100.00%)"
+Negative delays (retraction date earlier than publication date),0 (0.00%)
+Zero-day records (identical publication and retraction dates),"1,724 (3.04%); retained, ln(0 + 1) = 0; assessed in Table S8"
+Maximum recorded delay,"8,892 days (≈24.3 years); below the prespecified 30-year threshold"
+Records with more than 100 authors,0 (maximum team size = 88)
+Log-transformation check,LogRetractionDelay = ln(RetractionDelay + 1) verified for all records
+Subsample with unambiguous dates (day > 12 in both dates),"N = 18,983 (33.4%); used in the Table S8 robustness check"

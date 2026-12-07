@@ -1,0 +1,107 @@
+RWDB label,Class,Substantive category
+Author Unresponsive,Response/procedural label,Not a substantive reason
+Bias Issues or Lack of Balance,Substantive reason,Data and results unreliability
+Breach of Policy by Author,Substantive reason,Publication process issues
+Cites Retracted Work,Administrative/metadata label,Not a substantive reason
+Civil Proceedings,Substantive reason,Legal disputes
+Complaints about Author,Response/procedural label,Not a substantive reason
+Complaints about Company/Institution,Response/procedural label,Not a substantive reason
+Complaints about Third Party,Response/procedural label,Not a substantive reason
+Computer-Aided Content or Computer-Generated Content,Substantive reason,Publication malpractice
+Concerns/Issues About Authorship/Affiliation,Substantive reason,Ethical and compliance issues
+Concerns/Issues About Data,Substantive reason,Data and results unreliability
+Concerns/Issues About Image,Substantive reason,Data and results unreliability
+Concerns/Issues about Animal Welfare,Substantive reason,Ethical and compliance issues
+Concerns/Issues about Article,Substantive reason,Data and results unreliability
+Concerns/Issues about Human Subject Welfare,Substantive reason,Ethical and compliance issues
+Concerns/Issues about Referencing/Attributions,Substantive reason,Publication malpractice
+Concerns/Issues about Results and/or Conclusions,Substantive reason,Data and results unreliability
+Concerns/Issues about Third Party Involvement,Substantive reason,Publication malpractice
+Concerns/Issues with Peer Review,Substantive reason,Publication malpractice
+Conflict of Interest,Substantive reason,Ethical and compliance issues
+Contamination of Cell Lines/Tissues,Substantive reason,Data and results unreliability
+Contamination of Materials (General),Substantive reason,Data and results unreliability
+Copyright Claims,Substantive reason,Legal disputes
+Criminal Proceedings,Substantive reason,Legal disputes
+Date of Article and/or Notice Unknown,Administrative/metadata label,Not a substantive reason
+Doing the Right Thing,Administrative/metadata label,Not a substantive reason
+Duplication of Content through Error by Journal/Publisher,Substantive reason,Publication process issues
+Duplication of Data,Substantive reason,Publication process issues
+Duplication of Text,Substantive reason,Publication process issues
+Duplication of/in Article,Substantive reason,Publication process issues
+Duplication of/in Image,Substantive reason,Publication process issues
+Error by Journal/Publisher,Substantive reason,Publication process issues
+Error by Third Party,Substantive reason,Publication process issues
+Error in Analyses,Substantive reason,Data and results unreliability
+Error in Cell Lines/Tissues,Substantive reason,Data and results unreliability
+Error in Data,Substantive reason,Data and results unreliability
+Error in Image,Substantive reason,Data and results unreliability
+Error in Materials,Substantive reason,Data and results unreliability
+Error in Methods,Substantive reason,Data and results unreliability
+Error in Results and/or Conclusions,Substantive reason,Data and results unreliability
+Error in Text,Substantive reason,Data and results unreliability
+Ethical Violations by Author,Substantive reason,Ethical and compliance issues
+Ethical Violations by Company/Institution/Third Party,Substantive reason,Ethical and compliance issues
+Euphemisms for Duplication,Substantive reason,Publication process issues
+Euphemisms for Misconduct,Substantive reason,Research misconduct
+Euphemisms for Plagiarism,Substantive reason,Research misconduct
+Fake Peer Review,Substantive reason,Publication malpractice
+False/Forged Affiliation,Substantive reason,Research misconduct
+False/Forged Authorship,Substantive reason,Research misconduct
+Falsification/Fabrication of Data,Substantive reason,Research misconduct
+Falsification/Fabrication of Image,Substantive reason,Research misconduct
+Falsification/Fabrication of Results,Substantive reason,Research misconduct
+Hoax Paper,Substantive reason,Research misconduct
+Informed/Patient Consent - None/Withdrawn,Substantive reason,Ethical and compliance issues
+Investigation by Company/Institution,Investigation-process label,Not a substantive reason
+Investigation by Journal/Publisher,Investigation-process label,Not a substantive reason
+Investigation by ORI,Investigation-process label,Not a substantive reason
+Investigation by Third Party,Investigation-process label,Not a substantive reason
+Lack of Approval from Author,Substantive reason,Publication process issues
+Lack of Approval from Company/Institution,Substantive reason,Publication process issues
+Lack of Approval from Third Party,Substantive reason,Publication process issues
+Lack of IRB/IACUC Approval and/or Compliance,Substantive reason,Ethical and compliance issues
+Legal Reasons and/or Threats,Substantive reason,Legal disputes
+Manipulation of Images,Substantive reason,Research misconduct
+Manipulation of Results,Substantive reason,Research misconduct
+Miscommunication with/by Author,Response/procedural label,Not a substantive reason
+Miscommunication with/by Company/Institution,Response/procedural label,Not a substantive reason
+Miscommunication with/by Journal/Publisher,Response/procedural label,Not a substantive reason
+Miscommunication with/by Third Party,Response/procedural label,Not a substantive reason
+Misconduct - Official Investigation(s) and/or Finding(s),Substantive reason,Research misconduct
+Misconduct by Author,Substantive reason,Research misconduct
+Misconduct by Company/Institution,Substantive reason,Research misconduct
+Misconduct by Third Party,Substantive reason,Research misconduct
+No Further Action,Administrative/metadata label,Not a substantive reason
+Nonpayment of Fees and/or Refusal to Pay,Substantive reason,Publication process issues
+Not Presented at Conference,Substantive reason,Publication process issues
+Notice - Lack of,Administrative/metadata label,Not a substantive reason
+Notice - Limited or No Information,Administrative/metadata label,Not a substantive reason
+Notice - Unable to Access via current resources,Administrative/metadata label,Not a substantive reason
+Objections by Author(s),Response/procedural label,Not a substantive reason
+Objections by Company/Institution,Response/procedural label,Not a substantive reason
+Objections by Third Party,Response/procedural label,Not a substantive reason
+Original Data and/or Images not Provided and/or not Available,Substantive reason,Data and results unreliability
+Paper Mill,Substantive reason,Publication malpractice
+Plagiarism of Article,Substantive reason,Research misconduct
+Plagiarism of Data,Substantive reason,Research misconduct
+Plagiarism of Image,Substantive reason,Research misconduct
+Plagiarism of Text,Substantive reason,Research misconduct
+Publishing Ban,Administrative/metadata label,Not a substantive reason
+Removed,Administrative/metadata label,Not a substantive reason
+Results Not Reproducible,Substantive reason,Data and results unreliability
+Retract and Replace,Administrative/metadata label,Not a substantive reason
+Rogue Editor,Substantive reason,Publication malpractice
+Salami Slicing,Substantive reason,Research misconduct
+Taken from Dissertation/Thesis,Substantive reason,Publication process issues
+Taken via Peer Review,Substantive reason,Research misconduct
+Temporary Removal,Administrative/metadata label,Not a substantive reason
+Transfer of Copyright and/or Ownership,Substantive reason,Legal disputes
+Unreliable Data,Substantive reason,Data and results unreliability
+Unreliable Image,Substantive reason,Data and results unreliability
+Unreliable Results and/or Conclusions,Substantive reason,Data and results unreliability
+Updated to Correction,Administrative/metadata label,Not a substantive reason
+Updated to Retraction,Administrative/metadata label,Not a substantive reason
+Upgrade/Update of Prior Notice(s),Administrative/metadata label,Not a substantive reason
+Withdrawn as Out of Date,Substantive reason,Publication process issues
+Withdrawn to Publish in Different Journal,Substantive reason,Publication process issues

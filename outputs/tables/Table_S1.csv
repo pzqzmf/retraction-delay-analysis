@@ -1,0 +1,5 @@
+Step,Criterion,Records excluded,Records remaining
+Initial RWDB export,-,-,"63,275"
+1. Formal retractions only,"RetractionNature = ""Retraction"" (excluded: 3,409 expressions of concern, 1,327 corrections, 153 reinstatements)","4,889","58,386"
+2. Study window,Publication year and retraction year both within 2000-2024,"1,634","56,752"
+3. Data-quality check,Record with no institutional affiliation in the RWDB entry excluded (Record ID 34181),1,"56,751"

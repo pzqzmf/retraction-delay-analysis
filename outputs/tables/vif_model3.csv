@@ -1,0 +1,12 @@
+Predictor,VIF
+"C(PublisherGroup, Treatment(reference='Other'))[T.Elsevier]",1.2040796717682511
+"C(PublisherGroup, Treatment(reference='Other'))[T.Hindawi]",2.3941956564502207
+"C(PublisherGroup, Treatment(reference='Other'))[T.IEEE]",1.3946017051704844
+"C(PublisherGroup, Treatment(reference='Other'))[T.Springer]",1.2699808700266337
+"C(PublisherGroup, Treatment(reference='Other'))[T.Taylor & Francis]",1.0887757158821734
+"C(PublisherGroup, Treatment(reference='Other'))[T.Wiley]",1.1193535518514544
+TeamSize,1.7072382163288016
+InstitutionCounts,2.312641403053021
+CountryCounts,1.566514147445405
+SubjectCounts,1.0676655259621533
+ReasonCounts,2.079222949948788

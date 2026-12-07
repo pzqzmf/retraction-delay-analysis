@@ -1,0 +1,39 @@
+Variable,Model 3,Model 4
+Team Size,"0.0483***
+(0.003)","0.0270***
+(0.003)"
+Institution Count,"-0.0205***
+(0.006)","0.0225***
+(0.005)"
+Country Count,"-0.0312*
+(0.014)","-0.0183
+(0.013)"
+Subject Count,"-0.0075
+(0.009)","-0.0568***
+(0.009)"
+Reasons Count,"0.1072***
+(0.003)","0.1352***
+(0.003)"
+IEEE,"-2.4316***
+(0.015)","-2.2288***
+(0.046)"
+Hindawi,"-0.5252***
+(0.018)","0.0088
+(0.024)"
+Springer,"-0.2138***
+(0.023)","-0.1279***
+(0.024)"
+Elsevier,"-0.8836***
+(0.036)","-0.9006***
+(0.034)"
+Wiley,"0.1386***
+(0.036)","-0.0521
+(0.035)"
+Taylor & Francis,"-0.0184
+(0.030)","0.0949***
+(0.029)"
+Discipline fixed effects,No,Yes
+Document-type fixed effects,No,Yes
+Publication-year fixed effects,No,Yes
+Sample size,"56,751","56,751"
+R²,0.323,0.406

@@ -1,0 +1,107 @@
+﻿Label,Class,Category,N
+Author Unresponsive,Response/procedural label,Not a substantive reason,2238
+Bias Issues or Lack of Balance,Substantive reason,Data and results unreliability,84
+Breach of Policy by Author,Substantive reason,Publication process issues,4765
+Cites Retracted Work,Administrative/metadata label,Not a substantive reason,134
+Civil Proceedings,Substantive reason,Legal disputes,25
+Complaints about Author,Response/procedural label,Not a substantive reason,80
+Complaints about Company/Institution,Response/procedural label,Not a substantive reason,4
+Complaints about Third Party,Response/procedural label,Not a substantive reason,9
+Computer-Aided Content or Computer-Generated Content,Substantive reason,Publication malpractice,7534
+Concerns/Issues About Authorship/Affiliation,Substantive reason,Ethical and compliance issues,1669
+Concerns/Issues About Data,Substantive reason,Data and results unreliability,12643
+Concerns/Issues About Image,Substantive reason,Data and results unreliability,2170
+Concerns/Issues about Animal Welfare,Substantive reason,Ethical and compliance issues,22
+Concerns/Issues about Article,Substantive reason,Data and results unreliability,425
+Concerns/Issues about Human Subject Welfare,Substantive reason,Ethical and compliance issues,489
+Concerns/Issues about Referencing/Attributions,Substantive reason,Publication malpractice,11090
+Concerns/Issues about Results and/or Conclusions,Substantive reason,Data and results unreliability,8281
+Concerns/Issues about Third Party Involvement,Substantive reason,Publication malpractice,545
+Concerns/Issues with Peer Review,Substantive reason,Publication malpractice,9749
+Conflict of Interest,Substantive reason,Ethical and compliance issues,537
+Contamination of Cell Lines/Tissues,Substantive reason,Data and results unreliability,106
+Contamination of Materials (General),Substantive reason,Data and results unreliability,64
+Copyright Claims,Substantive reason,Legal disputes,612
+Criminal Proceedings,Substantive reason,Legal disputes,66
+Date of Article and/or Notice Unknown,Administrative/metadata label,Not a substantive reason,6213
+Doing the Right Thing,Administrative/metadata label,Not a substantive reason,131
+Duplication of Content through Error by Journal/Publisher,Substantive reason,Publication process issues,869
+Duplication of Data,Substantive reason,Publication process issues,676
+Duplication of Text,Substantive reason,Publication process issues,448
+Duplication of/in Article,Substantive reason,Publication process issues,3391
+Duplication of/in Image,Substantive reason,Publication process issues,4222
+Error by Journal/Publisher,Substantive reason,Publication process issues,718
+Error by Third Party,Substantive reason,Publication process issues,40
+Error in Analyses,Substantive reason,Data and results unreliability,1235
+Error in Cell Lines/Tissues,Substantive reason,Data and results unreliability,83
+Error in Data,Substantive reason,Data and results unreliability,1697
+Error in Image,Substantive reason,Data and results unreliability,805
+Error in Materials,Substantive reason,Data and results unreliability,170
+Error in Methods,Substantive reason,Data and results unreliability,1103
+Error in Results and/or Conclusions,Substantive reason,Data and results unreliability,1320
+Error in Text,Substantive reason,Data and results unreliability,676
+Ethical Violations by Author,Substantive reason,Ethical and compliance issues,608
+Ethical Violations by Company/Institution/Third Party,Substantive reason,Ethical and compliance issues,29
+Euphemisms for Duplication,Substantive reason,Publication process issues,1304
+Euphemisms for Misconduct,Substantive reason,Research misconduct,19
+Euphemisms for Plagiarism,Substantive reason,Research misconduct,3171
+Fake Peer Review,Substantive reason,Publication malpractice,8148
+False/Forged Affiliation,Substantive reason,Research misconduct,145
+False/Forged Authorship,Substantive reason,Research misconduct,820
+Falsification/Fabrication of Data,Substantive reason,Research misconduct,1418
+Falsification/Fabrication of Image,Substantive reason,Research misconduct,499
+Falsification/Fabrication of Results,Substantive reason,Research misconduct,95
+Hoax Paper,Substantive reason,Research misconduct,13
+Informed/Patient Consent - None/Withdrawn,Substantive reason,Ethical and compliance issues,1542
+Investigation by Company/Institution,Investigation-process label,Not a substantive reason,2471
+Investigation by Journal/Publisher,Investigation-process label,Not a substantive reason,22435
+Investigation by ORI,Investigation-process label,Not a substantive reason,231
+Investigation by Third Party,Investigation-process label,Not a substantive reason,14414
+Lack of Approval from Author,Substantive reason,Publication process issues,543
+Lack of Approval from Company/Institution,Substantive reason,Publication process issues,270
+Lack of Approval from Third Party,Substantive reason,Publication process issues,370
+Lack of IRB/IACUC Approval and/or Compliance,Substantive reason,Ethical and compliance issues,2369
+Legal Reasons and/or Threats,Substantive reason,Legal disputes,105
+Manipulation of Images,Substantive reason,Research misconduct,1193
+Manipulation of Results,Substantive reason,Research misconduct,33
+Miscommunication with/by Author,Response/procedural label,Not a substantive reason,95
+Miscommunication with/by Company/Institution,Response/procedural label,Not a substantive reason,9
+Miscommunication with/by Journal/Publisher,Response/procedural label,Not a substantive reason,17
+Miscommunication with/by Third Party,Response/procedural label,Not a substantive reason,12
+Misconduct - Official Investigation(s) and/or Finding(s),Substantive reason,Research misconduct,1212
+Misconduct by Author,Substantive reason,Research misconduct,1519
+Misconduct by Company/Institution,Substantive reason,Research misconduct,4
+Misconduct by Third Party,Substantive reason,Research misconduct,42
+No Further Action,Administrative/metadata label,Not a substantive reason,7
+Nonpayment of Fees and/or Refusal to Pay,Substantive reason,Publication process issues,10
+Not Presented at Conference,Substantive reason,Publication process issues,36
+Notice - Lack of,Administrative/metadata label,Not a substantive reason,300
+Notice - Limited or No Information,Administrative/metadata label,Not a substantive reason,11866
+Notice - Unable to Access via current resources,Administrative/metadata label,Not a substantive reason,127
+Objections by Author(s),Response/procedural label,Not a substantive reason,1727
+Objections by Company/Institution,Response/procedural label,Not a substantive reason,26
+Objections by Third Party,Response/procedural label,Not a substantive reason,726
+Original Data and/or Images not Provided and/or not Available,Substantive reason,Data and results unreliability,1903
+Paper Mill,Substantive reason,Publication malpractice,10319
+Plagiarism of Article,Substantive reason,Research misconduct,2549
+Plagiarism of Data,Substantive reason,Research misconduct,361
+Plagiarism of Image,Substantive reason,Research misconduct,598
+Plagiarism of Text,Substantive reason,Research misconduct,2148
+Publishing Ban,Administrative/metadata label,Not a substantive reason,80
+Removed,Administrative/metadata label,Not a substantive reason,3790
+Results Not Reproducible,Substantive reason,Data and results unreliability,779
+Retract and Replace,Administrative/metadata label,Not a substantive reason,878
+Rogue Editor,Substantive reason,Publication malpractice,2244
+Salami Slicing,Substantive reason,Research misconduct,27
+Taken from Dissertation/Thesis,Substantive reason,Publication process issues,334
+Taken via Peer Review,Substantive reason,Research misconduct,19
+Temporary Removal,Administrative/metadata label,Not a substantive reason,70
+Transfer of Copyright and/or Ownership,Substantive reason,Legal disputes,19
+Unreliable Data,Substantive reason,Data and results unreliability,1689
+Unreliable Image,Substantive reason,Data and results unreliability,211
+Unreliable Results and/or Conclusions,Substantive reason,Data and results unreliability,16833
+Updated to Correction,Administrative/metadata label,Not a substantive reason,4
+Updated to Retraction,Administrative/metadata label,Not a substantive reason,25
+Upgrade/Update of Prior Notice(s),Administrative/metadata label,Not a substantive reason,1723
+Withdrawn as Out of Date,Substantive reason,Publication process issues,339
+Withdrawn to Publish in Different Journal,Substantive reason,Publication process issues,493

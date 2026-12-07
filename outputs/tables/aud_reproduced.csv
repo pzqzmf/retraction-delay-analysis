@@ -1,0 +1,25 @@
+Specification,Treatment,Publisher,Beta,P,AbsDiff
+Model 3,"Flagged record retained (N = 56,752)",IEEE,-2.431591753458875,0.0,2.198836394518011e-05
+Model 3,"Flagged record excluded at cleaning stage (N = 56,751)",IEEE,-2.43161374182282,0.0,2.198836394518011e-05
+Model 3,"Flagged record retained (N = 56,752)",Elsevier,-0.8835454069136941,1.8347656636948956e-136,1.6565409751256865e-05
+Model 3,"Flagged record excluded at cleaning stage (N = 56,751)",Elsevier,-0.8835619723234454,1.8188487946957703e-136,1.6565409751256865e-05
+Model 3,"Flagged record retained (N = 56,752)",Hindawi,-0.5251214354841016,2.1414813356049437e-192,3.004541744378031e-05
+Model 3,"Flagged record excluded at cleaning stage (N = 56,751)",Hindawi,-0.5251514809015454,2.1356265673499438e-192,3.004541744378031e-05
+Model 3,"Flagged record retained (N = 56,752)",Springer,-0.21379181375659825,7.446911494914858e-20,1.846617157899577e-05
+Model 3,"Flagged record excluded at cleaning stage (N = 56,751)",Springer,-0.21381027992817725,7.401622532634076e-20,1.846617157899577e-05
+Model 3,"Flagged record retained (N = 56,752)",Wiley,0.13857878458202338,0.00010115672499969516,1.5218934001526296e-05
+Model 3,"Flagged record excluded at cleaning stage (N = 56,751)",Wiley,0.13856356564802186,0.000101341710847119,1.5218934001526296e-05
+Model 3,"Flagged record retained (N = 56,752)",Taylor & Francis,-0.018340063944932053,0.5383132598046275,1.7180210418653308e-05
+Model 3,"Flagged record excluded at cleaning stage (N = 56,751)",Taylor & Francis,-0.018357244155350706,0.53793550769823,1.7180210418653308e-05
+Model 4,"Flagged record retained (N = 56,752)",IEEE,-2.2287623255502265,0.0,6.320018455241438e-07
+Model 4,"Flagged record excluded at cleaning stage (N = 56,751)",IEEE,-2.228761693548381,0.0,6.320018455241438e-07
+Model 4,"Flagged record retained (N = 56,752)",Elsevier,-0.9005796526548482,8.598804986868066e-154,4.401821921851123e-06
+Model 4,"Flagged record excluded at cleaning stage (N = 56,751)",Elsevier,-0.90058405447677,8.607654383940538e-154,4.401821921851123e-06
+Model 4,"Flagged record retained (N = 56,752)",Hindawi,0.008816523821670908,0.7181741315657884,7.052857626105996e-06
+Model 4,"Flagged record excluded at cleaning stage (N = 56,751)",Hindawi,0.008809470964044802,0.7184002181804776,7.052857626105996e-06
+Model 4,"Flagged record retained (N = 56,752)",Springer,-0.12784985943670332,9.77725299188946e-08,6.0134173093528975e-06
+Model 4,"Flagged record excluded at cleaning stage (N = 56,751)",Springer,-0.12785587285401268,9.774340514560035e-08,6.0134173093528975e-06
+Model 4,"Flagged record retained (N = 56,752)",Wiley,-0.05211228299792524,0.13624647609843238,3.618082794289157e-06
+Model 4,"Flagged record excluded at cleaning stage (N = 56,751)",Wiley,-0.05211590108071953,0.13622062918406064,3.618082794289157e-06
+Model 4,"Flagged record retained (N = 56,752)",Taylor & Francis,0.09490833415786501,0.0009917257845052658,5.492610231055961e-06
+Model 4,"Flagged record excluded at cleaning stage (N = 56,751)",Taylor & Francis,0.09490284154763395,0.000992642240602155,5.492610231055961e-06
