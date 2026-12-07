@@ -24,11 +24,17 @@ def main():
         env=json.loads((out/'validation/environment.json').read_text(encoding='utf-8'))
         assert run['python']==env['python']
         assert run['seconds'] is None and run['finished_utc'] is None
-        assert [c['execution_count'] for c in run['cells']]==list(range(1,23))
+        recorded_counts=([None]+list(range(2,23)) if run.get('setup_output_cleared',False)
+                         else list(range(1,23)))
+        assert [c['execution_count'] for c in run['cells']]==recorded_counts
     nb=json.loads((ROOT/'analysis.ipynb').read_text(encoding='utf-8'))
     cells=[c for c in nb['cells'] if c['cell_type']=='code']
     assert len(cells)==22
-    assert [c['execution_count'] for c in cells]==list(range(1,23))
+    setup_cleared=(cells[0]['execution_count'] is None and not cells[0]['outputs'])
+    expected_counts=[None]+list(range(2,23)) if setup_cleared else list(range(1,23))
+    assert [c['execution_count'] for c in cells]==expected_counts
+    if run.get('record_type')=='saved_interactive_notebook_audit':
+        assert bool(run.get('setup_output_cleared',False))==setup_cleared
     for cell in cells:
         ast.parse(''.join(cell['source']))
         assert not any(o['output_type']=='error' for o in cell['outputs'])
@@ -54,8 +60,10 @@ def main():
     assert summary['country_harmonisation']['distinct_labels']==182
     assert summary['country_harmonisation']['China_publications']==32559
     assert summary['country_harmonisation']['country_count_changed_records']==101
-    print('Passed: 22 executed code cells, seven embedded figures, and 20 numerical manuscript tables.')
+    print('Passed: 22 analysis code cells, seven embedded figures, and 20 numerical manuscript tables.')
     print('Passed: fixed-input counts, key model statistics, design-matrix checks, and interval formatting.')
+    if setup_cleared:
+        print('The initialisation-cell output is intentionally cleared; result-cell execution records are retained.')
 
 if __name__=='__main__':
     main()

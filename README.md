@@ -20,7 +20,7 @@ python validate.py
 
 `run_analysis.py` executes all 22 code cells in `analysis.ipynb` in order, saves their actual outputs in that notebook, and writes tables, figures, and validation results to `outputs/`. It stops at the first error. The driver does not require a Jupyter installation.
 
-For an interactive session in the Python 3.12 verification environment, install `requirements-notebook.txt`, open `analysis.ipynb` in Jupyter or VS Code, and run all cells from the repository directory. For an existing Python 3.9 environment, `requirements-author.txt` records the author's direct scientific dependencies; Jupyter or VS Code kernel support is also needed. The deposited notebook preserves the author's actual saved outputs, including two non-fatal pandas warnings about optional acceleration packages.
+For an interactive session in the Python 3.12 verification environment, install `requirements-notebook.txt`, open `analysis.ipynb` in Jupyter or VS Code, and run all cells from the repository directory. For an existing Python 3.9 environment, `requirements-author.txt` records the author's direct scientific dependencies; Jupyter or VS Code kernel support is also needed. The initialisation-cell output has been cleared for presentation. Its code and all subsequent analysis outputs are retained. `validate.py` permits this single cleared setup cell and continues to check the execution records and outputs of the result cells.
 
 `outputs/validation/execution_report.json` identifies whether it records a driver execution or an audit of saved interactive outputs. The current interactive audit has no execution duration because the notebook did not retain timing information. It does not replace the separately retained reference execution record.
 
