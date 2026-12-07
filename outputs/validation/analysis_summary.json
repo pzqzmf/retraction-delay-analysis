@@ -1,0 +1,185 @@
+{
+  "n_total": 56751,
+  "n_source_rows": 56752,
+  "n_regression": 56751,
+  "zero_institution_records": 1,
+  "source": "data/processed/study_window.csv.gz",
+  "A_R2": 0.3448513223101579,
+  "B_R2": 0.4055526098079757,
+  "delta_R2": 0.06070128749781778,
+  "partial_R2": 0.09265269024408342,
+  "wald_chi2": 3278.391722706361,
+  "wald_df": 6,
+  "wald_p": 0.0,
+  "codebook_classes": {
+    "Administrative/metadata label": 14,
+    "Investigation-process label": 4,
+    "Response/procedural label": 11,
+    "Substantive reason": 77
+  },
+  "bulk_T10_records": 26463,
+  "bulk_T10_share": 0.4663001533012634,
+  "model_fit": {
+    "M1": {
+      "N": 56751,
+      "R2": 0.029765897116677986,
+      "F": 821.6752315290665,
+      "F_p_numeric": 2.0047159561349856e-179
+    },
+    "M2": {
+      "N": 56751,
+      "R2": 0.0922296498716969,
+      "F": 1650.4122956129129,
+      "F_p_numeric": 0.0
+    },
+    "M3": {
+      "N": 56751,
+      "R2": 0.32333594323296955,
+      "F": 8728.163913248773,
+      "F_p_numeric": 0.0
+    },
+    "M4": {
+      "N": 56751,
+      "R2": 0.4055526098079757,
+      "F": 2688.47829430475,
+      "F_p_numeric": 0.0
+    },
+    "A": {
+      "N": 56751,
+      "R2": 0.3448513223101579,
+      "F": 1667.6362924341493,
+      "F_p_numeric": 0.0
+    },
+    "SubstCount": {
+      "N": 56751,
+      "R2": 0.41351499221967325,
+      "F": 2643.916831709602,
+      "F_p_numeric": 0.0
+    },
+    "Reasons": {
+      "N": 56751,
+      "R2": 0.4444001950727198,
+      "F": 2603.8687899755932,
+      "F_p_numeric": 0.0
+    },
+    "Expanded": {
+      "N": 56751,
+      "R2": 0.40729180539556475,
+      "F": 2571.6633474853047,
+      "F_p_numeric": 0.0
+    },
+    "Research article": {
+      "N": 37384,
+      "R2": 0.1683345219574831,
+      "F": 184.30357948813878,
+      "F_p_numeric": 0.0
+    },
+    "Conference paper": {
+      "N": 12950,
+      "R2": 0.5301799138235697,
+      "F": 529.8736377885969,
+      "F_p_numeric": 0.0
+    },
+    "Publication 2000-2009": {
+      "N": 5988,
+      "R2": 0.3468729264876077,
+      "F": 738.1432637904798,
+      "F_p_numeric": 0.0
+    },
+    "Publication 2010-2019": {
+      "N": 28719,
+      "R2": 0.4101996067165231,
+      "F": 4075.648340327418,
+      "F_p_numeric": 0.0
+    },
+    "Publication 2020-2024": {
+      "N": 22044,
+      "R2": 0.18459349995587448,
+      "F": 232.4898890501314,
+      "F_p_numeric": 0.0
+    },
+    "No zero days": {
+      "N": 55027,
+      "R2": 0.6164280891913646,
+      "F": 3623.794018508056,
+      "F_p_numeric": 0.0
+    },
+    "No bulk": {
+      "N": 30288,
+      "R2": 0.20172951407309214,
+      "F": 188.1036943938642,
+      "F_p_numeric": 0.0
+    },
+    "Bulk control": {
+      "N": 56751,
+      "R2": 0.40736107498166585,
+      "F": 2634.2707771368614,
+      "F_p_numeric": 0.0
+    },
+    "Winsorized": {
+      "N": 56751,
+      "R2": 0.4051331242772602,
+      "F": 2692.523493931795,
+      "F_p_numeric": 0.0
+    },
+    "Journal clustered": {
+      "N": 56751,
+      "R2": 0.4055526098079757,
+      "F": 52.10481592136279,
+      "F_p_numeric": 0.0
+    },
+    "No high CookD": {
+      "N": 53635,
+      "R2": 0.58078547765213,
+      "F": 12494.13887119404,
+      "F_p_numeric": 0.0
+    }
+  },
+  "vif_single_intercept": {
+    "C(PublisherGroup, Treatment(reference='Other'))[T.Elsevier]": 1.2040796717682511,
+    "C(PublisherGroup, Treatment(reference='Other'))[T.Hindawi]": 2.3941956564502207,
+    "C(PublisherGroup, Treatment(reference='Other'))[T.IEEE]": 1.3946017051704844,
+    "C(PublisherGroup, Treatment(reference='Other'))[T.Springer]": 1.2699808700266337,
+    "C(PublisherGroup, Treatment(reference='Other'))[T.Taylor & Francis]": 1.0887757158821734,
+    "C(PublisherGroup, Treatment(reference='Other'))[T.Wiley]": 1.1193535518514544,
+    "TeamSize": 1.7072382163288016,
+    "InstitutionCounts": 2.312641403053021,
+    "CountryCounts": 1.566514147445405,
+    "SubjectCounts": 1.0676655259621533,
+    "ReasonCounts": 2.079222949948788
+  },
+  "design_intercept_columns": 1,
+  "design_rank": 12,
+  "design_columns": 12,
+  "date_matches": 56751,
+  "unparseable_dates": 0,
+  "zero_day_records": 1724,
+  "raw_processed_ID_set_equal": true,
+  "network_nodes": 20,
+  "network_edges": 50,
+  "network_communities": 6,
+  "network_community_sizes": [
+    8,
+    5,
+    3,
+    2,
+    1,
+    1
+  ],
+  "bulk_grouping_fields": [
+    "Publisher",
+    "Journal",
+    "RetractionDate"
+  ],
+  "bulk_T10_excluded_sample_N": 30288,
+  "bulk_rule_changed_records_on_same_sample": 86,
+  "affiliation_audit_max_abs_publisher_beta_change": 3.004541744378031e-05,
+  "wald_p_report": "< 0.001",
+  "country_harmonisation": {
+    "Taiwan": "China",
+    "distinct_labels": 182,
+    "China_publications": 32559,
+    "China_share_percent": 57.37167627002167,
+    "country_count_changed_records": 101
+  }
+}

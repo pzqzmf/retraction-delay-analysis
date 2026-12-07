@@ -1,0 +1,5 @@
+sample,publisher_field,N,bulk_T10_records
+Before affiliation exclusion,Publisher,56752,26464
+Before affiliation exclusion,PublisherGroup,56752,26550
+Final analytic sample,Publisher,56751,26463
+Final analytic sample,PublisherGroup,56751,26549

@@ -1,0 +1,120 @@
+{
+  "execution_method": "Sequential Python execution of every notebook code cell in a fresh process",
+  "finished_utc": "2026-12-07T04:43:53.840086+00:00",
+  "total_code_cells": 22,
+  "completed_code_cells": 22,
+  "all_passed": true,
+  "seconds": 108.354,
+  "cells": [
+    {
+      "cell": 1,
+      "status": "passed",
+      "seconds": 2.945
+    },
+    {
+      "cell": 2,
+      "status": "passed",
+      "seconds": 6.959
+    },
+    {
+      "cell": 3,
+      "status": "passed",
+      "seconds": 1.21
+    },
+    {
+      "cell": 4,
+      "status": "passed",
+      "seconds": 1.394
+    },
+    {
+      "cell": 5,
+      "status": "passed",
+      "seconds": 0.096
+    },
+    {
+      "cell": 6,
+      "status": "passed",
+      "seconds": 28.686
+    },
+    {
+      "cell": 7,
+      "status": "passed",
+      "seconds": 5.077
+    },
+    {
+      "cell": 8,
+      "status": "passed",
+      "seconds": 0.361
+    },
+    {
+      "cell": 9,
+      "status": "passed",
+      "seconds": 3.385
+    },
+    {
+      "cell": 10,
+      "status": "passed",
+      "seconds": 41.324
+    },
+    {
+      "cell": 11,
+      "status": "passed",
+      "seconds": 0.006
+    },
+    {
+      "cell": 12,
+      "status": "passed",
+      "seconds": 0.004
+    },
+    {
+      "cell": 13,
+      "status": "passed",
+      "seconds": 0.022
+    },
+    {
+      "cell": 14,
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "cell": 15,
+      "status": "passed",
+      "seconds": 0.713
+    },
+    {
+      "cell": 16,
+      "status": "passed",
+      "seconds": 1.788
+    },
+    {
+      "cell": 17,
+      "status": "passed",
+      "seconds": 3.409
+    },
+    {
+      "cell": 18,
+      "status": "passed",
+      "seconds": 2.625
+    },
+    {
+      "cell": 19,
+      "status": "passed",
+      "seconds": 2.619
+    },
+    {
+      "cell": 20,
+      "status": "passed",
+      "seconds": 0.461
+    },
+    {
+      "cell": 21,
+      "status": "passed",
+      "seconds": 0.147
+    },
+    {
+      "cell": 22,
+      "status": "passed",
+      "seconds": 4.487
+    }
+  ]
+}
